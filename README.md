@@ -26,7 +26,7 @@ npm run build
 ## Formspree setup (optional)
 1. Create a free form at https://formspree.io
 2. Copy the endpoint (e.g. https://formspree.io/f/xyz)
-3. Paste into `FORMSPREE_ENDPOINT` in `src/WakyRealEstate.jsx`
+3. Paste into `FORMSPREE_ENDPOINT` in `https://formspree.io/f/mvgdgypr`
 
 ## Exported assets
 - `favicon.png` — 32×32 favicon
